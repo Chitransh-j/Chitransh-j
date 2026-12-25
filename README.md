@@ -28,7 +28,6 @@ See them running: [Spotfinder video](https://www.youtube.com/watch?v=guH8B8qcoUw
 
 ## My contributions, being eaten
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chitransh-j/Chitransh-j/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Chitransh-j/Chitransh-j/output/github-snake.svg" alt="Animated snake eating my GitHub contribution graph">
-</picture>
+The same team also plays snake. Each day it takes on a [different year](scripts/team_snake.py) of my contributions, and players join as it eats.
+
+<img src="https://raw.githubusercontent.com/Chitransh-j/Chitransh-j/output/github-snake.svg" width="100%" alt="Animated game of snake: a football team follows the ball through a year of my GitHub contributions, and players join as it eats them.">

@@ -25,23 +25,18 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      # runs before the snake, whose container creates dist as root
       - name: draw today's match
         run: python3 scripts/matchday.py dist/matchday.svg
 
-      # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
-      - name: generate github-contribution-grid-snake.svg
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+      # reads my contributions through the GitHub CLI, with the built-in token
+      - name: draw today's game of snake
+        run: python3 scripts/team_snake.py dist/github-snake.svg
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       # push the content of <build_dir> to a branch
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
-      - name: push github-contribution-grid-snake.svg to the output branch
+      - name: push the images to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
