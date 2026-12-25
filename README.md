@@ -1,77 +1,34 @@
-![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) Hi ! I'm Chitransh 
-========================================================================================================================================
-<br/>
+<img src="https://raw.githubusercontent.com/Chitransh-j/Chitransh-j/output/matchday.svg" width="100%" alt="Chitransh Jawere, software developer at SanDisk. An animated football pitch where Dijkstra's algorithm finds the safest passing route to goal.">
+
+I firmly believe that Dijkstra's algorithm is witchcraft, so I gave it a football team. 🪄 Every day it gets a [new line-up](scripts/matchday.py) and has to find the safest way to goal.
+
+When I'm not doing that, I build full-stack web apps and desktop tools, mostly in Python and TypeScript. I'm proficient in Python backends and pointless jokes, and I live by "It works if it works". 🙂
+
+**[Portfolio](https://chitransh-portfolio-lake.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/chitransh-jawere-878497232/)** · **[X](https://x.com/ChitranshJawere)** · or say hi from your terminal:
 
 ```bash
 npx chitranshjawere
 ```
 
-A Full Stack Developer with a keen interest in Problem-solving, Data Structures, Algorithms and Football.<br/><br/>
-I am proficient in making Nextjs serverless actions and pointless jokes.🙂<br/><br/>
-I live by "It works if it works" and firmly believe that Dijkstra's algorithm is witchcraft.🪄<br/><br/>
-<hr/>
+## Things I've built
 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,html,css,react,nodejs,nextjs,nest,bash" /><br/>
-    <img src="https://skillicons.dev/icons?i=express,electron,tailwind,prisma,mongodb,mysql,git,github,docker,k8s" /><br>
-    <br>
-</div>
-<br/>
-<hr/>
-<!-- <h2 align="center">Coding Profiles 💻</h2>
-<br/>
-<div align="center">
-<table>
-  <tr>
-    <td>
-        <a href="https://leetcode.com/IchigoGoes/" target="_blank">
-        <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" target="_blank" />
-      </a>
-    </td>
-    <td>
-      <a href="https://auth.geeksforgeeks.org/user/chitranshjawere" target="_blank">
-         <img src="https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c" target="_blank" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://codeforces.com/profile/chitransh34" target="_blank">
-         <img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white" target="_blank" />
-      </a>
-    </td>
-    <td>
-        <a href="https://www.codechef.com/users/chitransh34" target="_blank">
-        <img src="https://img.shields.io/badge/CodeChef-%23964B00.svg?style=for-the-badge&logo=CodeChef&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-</table>
-</div>
-<br/>
-<hr/> -->
+<a href="https://github.com/Chitransh-j/Spotfinder"><img src="assets/spotfinder.svg" width="270" alt="Spotfinder: reservations backend split into auth, booking and payments. NestJS, MongoDB, Stripe, Docker."></a>
+<a href="https://github.com/Chitransh-j/mentibuddy"><img src="assets/mentibuddy.svg" width="270" alt="Mentibuddy: a dashboard for mental coaches to look after their clients. React, TypeScript, Prisma."></a>
+<a href="https://github.com/Chitransh-j/journalize"><img src="assets/journalize.svg" width="270" alt="Journalize: a desktop journal that keeps entries on your own machine. Electron, JavaScript."></a>
 
-<h2 align="center">My GitHub Stats and a Quote 📊 </h2>
+See them running: [Spotfinder video](https://www.youtube.com/watch?v=guH8B8qcoUw) · [Mentibuddy live](https://mentibuddy.vercel.app) · [Journalize download](https://github.com/Chitransh-j/journalize/releases)
 
+## Problems I've solved
 
-| ![Chitransh-j's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chitransh-j&layout=compact) | ![image](https://github.com/Chitransh-j/Chitransh-j/assets/135858715/fd42dce1-205d-4021-adf8-d50111de5f86) |
-|---|---|
+<a href="https://leetcode.com/IchigoGoes/"><img src="assets/leetcode.svg" width="818" alt="LeetCode: 1,100+ problems solved. 370+ easy, 630+ medium, 120+ hard. Longest streak: 212 days."></a>
 
+## Tools I use
 
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,ts,js,cpp,nodejs,nest,express,react,tailwind,electron,prisma,mongodb,mysql,docker,k8s,git,bash&perline=10" alt="Python, FastAPI, Django, Flask, TypeScript, JavaScript, C++, Node.js, NestJS, Express, React, Tailwind CSS, Electron, Prisma, MongoDB, MySQL, Docker, Kubernetes, Git, Bash">
+
+## My contributions, being eaten
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Chitransh-j/Chitransh-j/raw/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Chitransh-j/Chitransh-j/raw/output/github-snake.svg">
-  <img alt="a-snake-refresh-to-see" src="https://github.com/fky2015/Chitransh-j/raw/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chitransh-j/Chitransh-j/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Chitransh-j/Chitransh-j/output/github-snake.svg" alt="Animated snake eating my GitHub contribution graph">
 </picture>
-
-<br/>
-
-
-## Socials
-
-<p align="left"> <a href="https://www.github.com/Chitransh-j" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/chitransh-jawere-878497232/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/ChitranshJawere" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
-<br/>
-

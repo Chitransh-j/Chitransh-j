@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 818 148" width="818" height="148" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>LeetCode: 1,100+ problems solved. 370+ easy, 630+ medium, 120+ hard. Longest streak: 212 days.</title>
+<style>@keyframes g{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}.g{transform-origin:24px 0;animation:g 1.6s cubic-bezier(.2,.8,.2,1)}@media (prefers-reduced-motion:reduce){.g{animation:none}}</style>
+<rect width="818" height="148" rx="14" fill="#0a2536"/>
+<text x="24" y="62" font-size="46" font-weight="800" letter-spacing="-1" fill="#fff">1,100+</text>
+<text x="190" y="60" font-size="22" font-weight="600" fill="#d5e8f5">LeetCode problems solved</text>
+<text x="794" y="52" font-size="28" font-weight="800" text-anchor="end" fill="#ffd23f">212 days</text><text x="794" y="74" font-size="15" text-anchor="end" fill="#d5e8f5">longest streak</text>
+<g class="g"><rect x="24.0" y="92" width="248.1" height="12" rx="6" fill="#7cc0ee"/><rect x="276.1" y="92" width="430.3" height="12" rx="6" fill="#ffffff"/><rect x="710.4" y="92" width="79.6" height="12" rx="6" fill="#ffd23f"/></g>
+<g font-size="17" font-weight="600"><text x="24" y="130" fill="#7cc0ee">370+ easy</text><text x="276" y="130" fill="#fff">630+ medium</text><text x="794" y="130" text-anchor="end" fill="#ffd23f">120+ hard</text></g>
+</svg>

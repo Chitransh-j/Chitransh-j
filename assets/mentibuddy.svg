@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 212" width="270" height="212" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>Mentibuddy: A dashboard for mental coaches to look after their clients. React, TypeScript, Prisma</title>
+<style>@keyframes k0{0%,15%{opacity:0}20%,95%{opacity:1}100%{opacity:0}}.k0{animation:k0 5s linear infinite}@keyframes k1{0%,33%{opacity:0}38%,95%{opacity:1}100%{opacity:0}}.k1{animation:k1 5s linear infinite}@keyframes k2{0%,51%{opacity:0}56%,95%{opacity:1}100%{opacity:0}}.k2{animation:k2 5s linear infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="270" height="212" rx="14" fill="#0a2536"/>
+<circle cx="30" cy="28" r="8" fill="#7cc0ee"/><rect x="48" y="24" width="130" height="8" rx="4" fill="#fff" opacity=".3"/><path class="k0" d="M232 28l5 5 9-10" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="52" r="8" fill="#7cc0ee"/><rect x="48" y="48" width="96" height="8" rx="4" fill="#fff" opacity=".3"/><path class="k1" d="M232 52l5 5 9-10" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="76" r="8" fill="#7cc0ee"/><rect x="48" y="72" width="150" height="8" rx="4" fill="#fff" opacity=".3"/><path class="k2" d="M232 76l5 5 9-10" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="122" font-size="21" font-weight="800" fill="#fff">Mentibuddy</text>
+<text x="18" y="146" font-size="14" fill="#d5e8f5">A dashboard for mental coaches</text><text x="18" y="165" font-size="14" fill="#d5e8f5">to look after their clients</text>
+<text x="18" y="194" font-size="12.5" fill="#7cc0ee">React, TypeScript, Prisma</text>
+</svg>
